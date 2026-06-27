@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="theme-switch">
+    <button id="toggleTheme">🌙</button>
+</div>
+
+<div class="container">
+
+    <!-- Quiz Section -->
+    <div class="quiz-card">
+
+        <h1>🎯 Ultimate Quiz Game</h1>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="timer">
+            ⏰ Time Left:
+            <span id="timer">15</span>s
+        </div>
+
+        <p id="questionCount"></p>
+
+        <h2 id="question"></h2>
+
+        <div id="options"></div>
+
+        <button id="nextBtn">Next Question ➜</button>
+
+    </div>
+
+    <!-- Result Section -->
+    <div class="result-card hidden" id="resultCard">
+
+        <div id="celebration" class="hidden">
+            🎊 🎊 🎊 🎊
+            <h2>Congratulations!</h2>
+        </div>
+
+        <h1>Quiz Completed 🎉</h1>
+
+        <div class="result-details">
+
+            <p>
+                <strong>Total Questions:</strong>
+                <span id="totalQuestions"></span>
+            </p>
+
+            <p>
+                <strong>Correct Answers:</strong>
+                <span id="correctAnswers"></span>
+            </p>
+
+            <p>
+                <strong>Wrong Answers:</strong>
+                <span id="wrongAnswers"></span>
+            </p>
+
+            <p>
+                <strong>Percentage:</strong>
+                <span id="percentage"></span>
+            </p>
+
+            <p>
+                <strong>Time Taken:</strong>
+                <span id="timeTaken"></span>
+            </p>
+
+        </div>
+
+        <h2 id="performanceMsg"></h2>
+
+        <p id="quote"></p>
+
+        <div id="score"></div>
+
+        <button id="reviewBtn">Review Answers</button>
+
+<div id="reviewSection" class="hidden">
+    <h2>📋 Answer Review</h2>
+    <div id="reviewList"></div>
+</div>
+
+        <button onclick="location.reload()">
+            Restart Quiz
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
